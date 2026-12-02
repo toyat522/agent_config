@@ -12,7 +12,6 @@ command -v claude >/dev/null || curl -fsSL https://claude.ai/install.sh | bash
 pi install npm:context-mode
 pi install npm:pi-subagents
 pi install npm:pi-web-access
-pi install npm:pi-lens
 pi install npm:@juicesharp/rpiv-ask-user-question
 pi install npm:@juicesharp/rpiv-btw
 
