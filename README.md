@@ -12,6 +12,12 @@ stow --no-folding -t ~ --simulate --verbose pi claude codex agents
 
 Rerun without `--simulate` to apply. List only the agents you want to configure.
 
+### Pi inline images in tmux
+
+The `pi` Stow package includes `tmux-images.ts` for inline image previews in
+Kitty. With nested tmux over SSH, both servers need `allow-passthrough on`,
+which `nixcfg` sets.
+
 ### Install shared tools
 
 Requires Node.js 24.15+ and `npx`. On Ubuntu, install Node.js from NodeSource:
