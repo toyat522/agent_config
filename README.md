@@ -7,7 +7,7 @@ Shared instructions and tools for Pi, Claude Code, and Codex.
 ### Symlink agent instructions
 
 ```sh
-stow --no-folding -t ~ --simulate --verbose pi claude codex
+stow --no-folding -t ~ --simulate --verbose pi claude codex agents
 ```
 
 Rerun without `--simulate` to apply. List only the agents you want to configure.
