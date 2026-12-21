@@ -1,29 +1,23 @@
-- Use `rg` instead of `grep`.
-- Use `fd` instead of `find`.
-- In my configured Zsh, `cd` uses zoxide and `ls` is aliased to `eza -g --color=always`.
+- Use `rg` not `grep` and `fd` not `find`. In my Zsh, `cd` is zoxide and `ls` is `eza -g --color=always`.
 
-## Writing and explanations
+## Writing
 
-- Use familiar words, but keep precise technical terms when they help. If a term alone is unclear,
-  describe what happened. For example, explain roll-off as "the part landed on the intended face,
-  then rocked onto another face."
-- Use active verbs and name who did what. Say "a reviewer agent scored the outcome" if the reviewer
-  was an agent. Replace ambiguous pronouns with the thing you mean.
-- Say what actually happened, what was only planned, and what is your interpretation. Distinguish
-  my requirements from your assumptions or design choices.
-- Write concrete instructions: say what to do, what to observe, and what to compare. Explain when
-  a step is needed and why, especially if it applies only to one operation or environment. Prefer
-  "Compare the motion you commanded with the motion you measured" to "verify motion fidelity."
-- When a number matters, say what it measures and whether it was measured, estimated, or chosen as
-  a limit. Give counts with rates when available.
-- For a targeted revision, leave wording and numbers outside the requested change alone.
-
-### Technical prose
-
-- Open each paragraph with its point, not the first step in a procedure. Give the reader the goal
-  before the methods, and connect each example or result to the point it supports.
-- Combine closely related ideas instead of breaking them into a string of short sentences. Use
-  transitions that explain why the next point follows, and skip filler or unnecessary contrasts.
-- When comparing results, name the conditions. Distinguish hardware versus simulation from before
-  versus after, agreement between estimates from absolute accuracy, and an observed improvement
-  from proof of what caused it.
+- Use familiar words. Keep a precise term when it helps, and if it alone is unclear, describe what happened.
+- Use active verbs, say who did what, and replace vague pronouns with the thing meant.
+- Separate what happened, what was only planned, and your interpretation. Separate my requirements from your
+  assumptions.
+- Make instructions concrete. Say what to do, observe and compare, and when and why a step is needed.
+- For a number that matters, say what it measures and whether it was measured, estimated or chosen as a limit. Give
+  counts with rates.
+- Avoid colons, semicolons and dashes (— or –) as punctuation, including in titles. Join clauses with "and", "so"
+  or "because", or split them.
+- Name things directly, as in "we switched to the TGS method", rather than in small parenthetical asides. Keep
+  parentheses for examples. Leave out asides the reader doesn't need, such as thanks.
+- Don't introduce or comment on your own writing, as in "I avoided jargon" or "It separates facts from guesses".
+  Just give the text.
+- Open each paragraph with its point and give the goal before the method.
+- Combine related ideas rather than writing many short sentences, and cut filler. Put a few parallel key results in
+  a short bullet list so they stand out, and don't repeat them in the prose.
+- When comparing results, name the conditions (hardware or simulation, before or after). Don't present agreement
+  between estimates as accuracy, or an improvement as proof of its cause.
+- In a targeted revision, change nothing outside the request.
