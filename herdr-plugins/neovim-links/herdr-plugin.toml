@@ -1,0 +1,24 @@
+id = "agent-config.neovim-links"
+name = "Neovim file links"
+version = "0.2.1"
+min_herdr_version = "0.9.5"
+description = "Open a clicked local file in a Neovim split"
+platforms = ["linux", "macos"]
+
+[[link_handlers]]
+id = "file"
+title = "Open file in Neovim"
+pattern = '^file://(?:localhost)?/'
+action = "open"
+
+[[actions]]
+id = "open"
+title = "Open clicked file in Neovim"
+contexts = ["pane"]
+command = ["python3", "open_file.py"]
+
+[[panes]]
+id = "editor"
+title = "Editor"
+placement = "split"
+command = ["sh", "-c", 'exec python3 "$HERDR_PLUGIN_ROOT/open_file.py" --editor']

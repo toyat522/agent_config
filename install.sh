@@ -11,6 +11,8 @@ command -v claude >/dev/null || curl -fsSL https://claude.ai/install.sh | bash
 # Herdr TUI
 command -v herdr >/dev/null || curl -fsSL https://herdr.dev/install.sh | sh
 herdr integration install pi
+repo_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+herdr plugin link "$repo_dir/herdr-plugins/neovim-links"
 
 # Pi extensions
 pi install npm:context-mode
