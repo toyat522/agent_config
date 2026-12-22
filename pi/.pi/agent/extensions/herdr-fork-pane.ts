@@ -105,7 +105,8 @@ export default function (pi: ExtensionAPI) {
 					"--env", `HERDR_PI_FORK_ENTRY=${entryId}`,
 				]);
 				const childPane = result.plugin_pane?.pane?.pane_id;
-				if (childPane) await herdr(["pane", "rename", childPane, forkName]).catch(() => {});
+				// Keep the saved session name, but clear Herdr's required plugin pane title.
+				if (childPane) await herdr(["pane", "rename", childPane, "--clear"]).catch(() => {});
 			} catch (error) {
 				const message = error instanceof Error ? error.message : String(error);
 				ctx.ui.notify(`Fork pane: ${message}${savedFile ? `\nSaved fork: ${savedFile}` : ""}`, "error");
