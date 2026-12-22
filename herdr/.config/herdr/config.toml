@@ -23,6 +23,11 @@ navigate_pane_up = "shift+k"
 previous_agent = "prefix+left"
 next_agent = "prefix+right"
 
+[[keys.command]]
+key = "prefix+!"
+type = "shell"
+command = '"$HERDR_BIN_PATH" pane move "$HERDR_ACTIVE_PANE_ID" --new-tab --workspace "$HERDR_ACTIVE_WORKSPACE_ID" --focus'
+
 [ui]
 mouse_capture = true
 sidebar_collapsed_mode = "hidden"
