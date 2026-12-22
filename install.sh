@@ -15,6 +15,13 @@ repo_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 herdr plugin link "$repo_dir/herdr-plugins/neovim-links"
 herdr plugin link "$repo_dir/herdr-plugins/pi-fork"
 
+# Install the skill bundled with this Herdr version for Pi only
+herdr_skill_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}/skills/herdr"
+herdr_skill=$(herdr --skill)
+[[ -n "$herdr_skill" ]]
+mkdir -p "$herdr_skill_dir"
+printf '%s\n' "$herdr_skill" > "$herdr_skill_dir/SKILL.md"
+
 # Pi extensions
 pi install npm:context-mode
 pi install npm:pi-subagents
