@@ -7,16 +7,10 @@ Shared instructions and tools for Pi, Claude Code, and Codex.
 ### Symlink agent instructions
 
 ```sh
-stow --no-folding -t ~ --simulate --verbose pi claude codex agents
+stow --no-folding -t ~ --simulate --verbose pi claude codex agents herdr
 ```
 
-Rerun without `--simulate` to apply. List only the agents you want to configure.
-
-### Pi inline images in tmux
-
-The `pi` Stow package includes `tmux-images.ts` for inline image previews in
-Kitty. With nested tmux over SSH, both servers need `allow-passthrough on`,
-which `nixcfg` sets.
+Rerun without `--simulate` to apply. List only the packages you want to configure.
 
 ### Install shared tools
 

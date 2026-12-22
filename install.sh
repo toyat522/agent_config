@@ -8,6 +8,10 @@ command -v pi >/dev/null || curl -fsSL https://pi.dev/install.sh | sh
 command -v codex >/dev/null || curl -fsSL https://chatgpt.com/codex/install.sh | sh
 command -v claude >/dev/null || curl -fsSL https://claude.ai/install.sh | bash
 
+# Herdr TUI
+command -v herdr >/dev/null || curl -fsSL https://herdr.dev/install.sh | sh
+herdr integration install pi
+
 # Pi extensions
 pi install npm:context-mode
 pi install npm:pi-subagents
