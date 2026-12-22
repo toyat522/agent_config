@@ -29,3 +29,7 @@ sidebar_collapsed_mode = "hidden"
 
 [ui.toast]
 delivery = "system"
+
+[terminal]
+# Launch Zsh directly so Herdr can track its working directory.
+default_shell = "zsh"
