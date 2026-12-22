@@ -13,6 +13,7 @@ command -v herdr >/dev/null || curl -fsSL https://herdr.dev/install.sh | sh
 herdr integration install pi
 repo_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 herdr plugin link "$repo_dir/herdr-plugins/neovim-links"
+herdr plugin link "$repo_dir/herdr-plugins/pi-fork"
 
 # Pi extensions
 pi install npm:context-mode

@@ -27,6 +27,18 @@ Then run:
 ./install.sh
 ```
 
+### Fork a Pi session in a Herdr pane
+
+```
+/fork-pane
+```
+
+`./install.sh` links the Herdr plugin. To install just the `fork-pane` plugin:
+
+```
+herdr plugin link "$PWD/herdr-plugins/pi-fork"
+```
+
 ### Trust plugin hooks
 
 ```sh

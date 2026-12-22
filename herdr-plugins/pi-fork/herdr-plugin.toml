@@ -1,0 +1,12 @@
+id = "agent-config.pi-fork"
+name = "Pi forks"
+version = "0.1.0"
+min_herdr_version = "0.9.5"
+description = "Open an independent Pi fork in a Herdr split"
+platforms = ["linux", "macos"]
+
+[[panes]]
+id = "fork"
+title = "Pi fork"
+placement = "split"
+command = ["sh", "-c", 'exec pi --agent-dir "$HERDR_PI_AGENT_DIR" --session-dir "$HERDR_PI_SESSION_DIR" --session "$HERDR_PI_FORK_FILE"']
