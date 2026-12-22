@@ -2,6 +2,7 @@ onboarding = false
 
 [keys]
 prefix = "ctrl+a"
+detach = ["prefix+d", "prefix+q"]
 split_vertical = "prefix+v"
 split_horizontal = "prefix+s"
 settings = "prefix+shift+s"
