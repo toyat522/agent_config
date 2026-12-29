@@ -39,6 +39,11 @@ Then run:
 herdr plugin link "$PWD/herdr-plugins/pi-fork"
 ```
 
+### Wake Pi when a dispatched agent finishes
+
+The `wake-when-done.ts` extension gives Pi a `wake_when_done` tool. Pi runs a blocking command in the background, such as
+`herdr --machine <label> agent prompt <agent> "<task>" --wait`, and starts a new turn when the command exits.
+
 ### Trust plugin hooks
 
 ```sh
